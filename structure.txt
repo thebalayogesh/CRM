@@ -1,0 +1,53 @@
+.
+├── build.ts
+├── bun-env.d.ts
+├── bunfig.toml
+├── bun.lock
+├── components.json
+├── node_modules
+│   ├── aria-hidden
+│   ├── bun-plugin-tailwind
+│   ├── bun-types
+│   ├── class-variance-authority
+│   ├── clsx
+│   ├── csstype
+│   ├── detect-node-es
+│   ├── @floating-ui
+│   ├── get-nonce
+│   ├── lucide-react
+│   ├── @radix-ui
+│   ├── react
+│   ├── react-dom
+│   ├── react-remove-scroll
+│   ├── react-remove-scroll-bar
+│   ├── react-style-singleton
+│   ├── scheduler
+│   ├── tailwindcss
+│   ├── tailwindcss-animate
+│   ├── tailwind-merge
+│   ├── tslib
+│   ├── @types
+│   ├── typescript
+│   ├── undici-types
+│   ├── use-callback-ref
+│   └── use-sidecar
+├── package.json
+├── README.md
+├── src
+│   ├── APITester.tsx
+│   ├── App.tsx
+│   ├── components
+│   ├── frontend.tsx
+│   ├── index.css
+│   ├── index.html
+│   ├── index.tsx
+│   ├── lib
+│   ├── logo.svg
+│   └── react.svg
+├── structure.txt
+├── styles
+│   └── globals.css
+└── tsconfig.json
+
+31 directories, 18 files
+

@@ -1,0 +1,28 @@
+GET http://localhost:3000/api/hello/BalaYogesh
+###
+
+GET  http://localhost:3000/api/hello/Yogesh?age=22&city=chennai
+###
+
+GET http://localhost:3000/api/health
+
+###
+
+GET http://localhost:3000/api/ready
+
+###
+
+POST  http://localhost:3000/api/hello/Yogesh?age=22&city=chennai
+###
+
+PUT http://localhost:3000/api/hello/Yogesh
+###
+
+DELETE http://localhost:3000/api/hello/Yogesh
+###
+
+GET http://localhost:3000/
+###
+
+POST http://localhost:3000/api/posts
+###
